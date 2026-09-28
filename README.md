@@ -27,5 +27,30 @@ Stable Internet Connection (The setup will download approximately 1GB of require
 5. System Restart: Allow the system to restart automatically to apply the configuration.
 6. Finish: After your computer reboots, launch SPSS Statistics and enjoy the software.
 
+**License Detection Issue**
+
+Following up on my previous post about IBM SPSS Statistics 31 installation:
+
+Some users who previously had SPSS 27 installed may face a license detection issue after upgrading to SPSS 31.
+
+*Facing a License Detection Issue with IBM SPSS Statistics 31?*
+
+Some users who previously had *IBM SPSS Statistics 27* installed may encounter a license detection issue after uninstalling SPSS 27 and installing SPSS 31.
+
+If you had SPSS 27 installed previously, make sure to *remove the leftover IBM folders* from your C: drive after uninstalling SPSS 27. These folders are commonly found at:
+
+* `C:\Users\username\OneDrive\Documents\IBM`
+* `C:\Program Files\Common Files\IBM`
+* `C:\Program Files\IBM`
+
+After removing the leftover folders, restart your system and then proceed with the **SPSS 31 installation**. This should resolve the license detection issue in most cases.
+
+However, if you are installing *SPSS 31 directly* and have never had SPSS 27 installed on your system, you should not face this particular issue.
+
+For further installation and licensing instructions, please open the *README file* provided with the installation package available at following link.
+
+*https://drive.google.com/file/d/1VkxL_9DmpHJYhCDBKFIxayTBkWq8uBRU/view?usp=sharing*
+
+I hope this helps anyone experiencing issues while upgrading from SPSS 27 to SPSS 31.
 
 **Credit:** Nayyer Waseem (M.Phill Statistics), for further inquiries: nayyerwaseem92472@gmail.com, www.linkedin.com/in/nayyer-waseem-01na
